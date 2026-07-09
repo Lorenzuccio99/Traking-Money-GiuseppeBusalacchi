@@ -54,3 +54,12 @@ Versione v48:
 - Periodo finanziario adattato allo stipendio dell'8 del mese.
 - Se l'8 cade di sabato, domenica o festivo italiano, l'inizio periodo viene anticipato all'ultimo giorno lavorativo precedente.
 - Il giorno di inizio nuovo periodo è conteggiato solo nel nuovo periodo.
+
+
+Versione v53:
+- Base v48: Giuseppe Busalacchi + stipendio giorno 8.
+- Applicate le modifiche liquid glass premium delle versioni successive.
+- Drag live tra pulsanti della barra inferiore.
+- Lente premium con glow cromatico e riflesso animato.
+- Rimosso l'artefatto rettangolare durante la pressione.
+- Bloccati copia/incolla, selezione e callout iOS sulla barra liquid glass.
