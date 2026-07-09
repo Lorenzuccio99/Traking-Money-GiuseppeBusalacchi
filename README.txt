@@ -47,3 +47,10 @@ Uso corretto:
 Nota:
 - Gli aggiornamenti futuri richiedono sempre una prima apertura online della nuova versione.
 - I dati restano locali sul dispositivo. Esegui spesso Backup Completo JSON.
+
+
+Versione v48:
+- Personalizzazione intestazione: Giuseppe Busalacchi.
+- Periodo finanziario adattato allo stipendio dell'8 del mese.
+- Se l'8 cade di sabato, domenica o festivo italiano, l'inizio periodo viene anticipato all'ultimo giorno lavorativo precedente.
+- Il giorno di inizio nuovo periodo è conteggiato solo nel nuovo periodo.
